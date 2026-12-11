@@ -85,10 +85,10 @@ its proposal tools are not a guarantee of read-only access.
 
 Classify each change in its PR description as **configuration**, **upstream
 candidate**, or **personal customization**. Favor configuration and existing
-extension points before application patches. Use focused `codex/` branches and
+extension points before application patches. Use focused branches prefixed with codex/ and
 Conventional Commit messages; do not commit or push unrelated files.
 
-The integration branch is `codex/tensor`; `main` follows upstream. An application
+The integration branch is codex/tensor; `main` follows upstream. An application
 PR does not deploy the application. Upstream updates, image publication,
 migrations, deployment and live data changes are separate operations. Preserve
 license and attribution, and follow upstream's advance discussion requirement
