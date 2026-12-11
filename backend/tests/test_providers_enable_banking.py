@@ -2283,7 +2283,10 @@ async def test_get_transactions_keeps_identical_entries_of_one_day(eb_keys):
     }
 
     def handler(request: httpx.Request) -> httpx.Response:
-        return httpx.Response(200, json=page)
+        # A page may repeat under a new cursor. Reusing the same cursor
+        # itself is a separate, incomplete-read error.
+        cursor = "cursor-b" if "continuation_key" in request.url.params else "cursor-a"
+        return httpx.Response(200, json={**page, "continuation_key": cursor})
 
     with _patch_client(provider, handler):
         txns = await provider.get_transactions(
