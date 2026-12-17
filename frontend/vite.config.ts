@@ -4,6 +4,7 @@ import { readdirSync } from 'node:fs'
 import path from 'node:path'
 import { defineConfig, loadEnv } from 'vite'
 import { VitePWA } from 'vite-plugin-pwa'
+import { navigateFallbackDenylist } from './build/navigation.ts'
 import { resolveAppVersion } from './build/version.ts'
 
 // Must match the statically bundled locales in src/lib/i18n.ts; every other
@@ -105,7 +106,7 @@ export default defineConfig(async ({ mode }) => {
           // the pattern above. Leave headroom above its current size.
           maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
           navigateFallback: '/index.html',
-          navigateFallbackDenylist: [/^\/api\//, /^\/i\//],
+          navigateFallbackDenylist,
           cleanupOutdatedCaches: true,
         },
       }),
