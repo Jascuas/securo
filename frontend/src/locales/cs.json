@@ -822,6 +822,8 @@
     "loginDescription": "Přihlásit se ke svému účtu",
     "invalidCredentials": "Nesprávný e-mail nebo heslo",
     "serverError": "Nepodařilo se připojit k serveru. Zkontrolujte připojení nebo zda běží backend a zkuste to znovu.",
+    "waking": "Probouzím Securo…",
+    "renewAccess": "Obnovit přístup",
     "authConfigUnavailable": "Možnosti ověření se nepodařilo načíst. Lokální přihlášení zůstává dostupné; server uplatní svou nastavenou politiku.",
     "noAuthMethodConfigured": "Není nastaven žádný způsob ověření. Kontaktujte správce a zkontrolujte nastavení OIDC.",
     "noAccount": "Nemáte účet?",

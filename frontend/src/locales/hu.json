@@ -798,6 +798,8 @@
     "loginDescription": "Jelentkezz be a fiókod eléréséhez",
     "invalidCredentials": "Hibás e-mail-cím vagy jelszó",
     "serverError": "Nem sikerült csatlakozni a szerverhez. Ellenőrizd a kapcsolatot, illetve hogy fut-e a backend, majd próbáld újra.",
+    "waking": "A Securo ébresztése…",
+    "renewAccess": "Hozzáférés megújítása",
     "authConfigUnavailable": "Nem sikerült betölteni a hitelesítési lehetőségeket. A helyi bejelentkezés továbbra is elérhető; a szerver a beállított szabályzatát alkalmazza.",
     "noAuthMethodConfigured": "Nincs beállítva hitelesítési mód. Fordulj az adminisztrátorhoz, és ellenőrizd az OIDC-beállításokat.",
     "noAccount": "Még nincs fiókod?",

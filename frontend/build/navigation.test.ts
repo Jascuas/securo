@@ -8,6 +8,7 @@ describe('offline navigation fallback', () => {
     '/cdn-cgi',
     '/cdn-cgi?test',
     '/api/health',
+    '/login?renew-access=1',
     '/i/example',
   ])('leaves %s to the network', (path) => {
     expect(navigateFallbackDenylist.some((pattern) => pattern.test(path))).toBe(true)

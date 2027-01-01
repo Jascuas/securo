@@ -798,6 +798,8 @@
     "loginDescription": "登录以访问你的账号",
     "invalidCredentials": "邮箱或密码不正确",
     "serverError": "无法连接到服务器。请检查网络连接或确认后端服务正在运行，然后重试。",
+    "waking": "正在唤醒 Securo…",
+    "renewAccess": "重新授权",
     "authConfigUnavailable": "无法加载认证选项。本地登录仍可使用，服务器将按其配置的策略执行校验。",
     "noAuthMethodConfigured": "未配置任何认证方式。请联系管理员并检查 OIDC 设置。",
     "noAccount": "还没有账号？",

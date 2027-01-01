@@ -798,6 +798,8 @@
     "loginDescription": "登入以訪問你的帳號",
     "invalidCredentials": "電郵或密碼不正確",
     "serverError": "無法連接到伺服器。請檢查網絡連接或確認後端服務正在運行，然後重試。",
+    "waking": "正在喚醒 Securo…",
+    "renewAccess": "重新授權",
     "authConfigUnavailable": "無法載入認證選項。本地登入仍可使用，伺服器將按其配置的策略執行校驗。",
     "noAuthMethodConfigured": "未配置任何認證方式。請聯絡管理員並檢查 OIDC 設定。",
     "noAccount": "還沒有帳號？",

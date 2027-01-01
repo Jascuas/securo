@@ -800,6 +800,8 @@
     "loginDescription": "Inicia sesión para acceder a tu cuenta",
     "invalidCredentials": "Correo o contraseña inválidos",
     "serverError": "No se pudo conectar con el servidor. Comprueba tu conexión o que el backend esté en ejecución e inténtalo de nuevo.",
+    "waking": "Despertando Securo…",
+    "renewAccess": "Renovar acceso",
     "authConfigUnavailable": "No se pudieron cargar las opciones de autenticación. El inicio de sesión local sigue disponible; el servidor aplicará la política configurada.",
     "noAuthMethodConfigured": "No hay ningún método de autenticación configurado. Contacta con el administrador y revisa la configuración de OIDC.",
     "noAccount": "¿No tienes una cuenta?",
