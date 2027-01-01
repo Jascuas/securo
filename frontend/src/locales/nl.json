@@ -865,6 +865,8 @@
     "passkeyCreated": "Gemaakt",
     "passkeyLastUsed": "Laatst gebruikt",
     "passkeyNeverUsed": "Nooit",
+    "waking": "Securo wordt gestart…",
+    "renewAccess": "Toegang vernieuwen",
     "authConfigUnavailable": "De authenticatieopties konden niet worden geladen. Lokaal inloggen blijft beschikbaar; de server past het geconfigureerde beleid toe.",
     "noAuthMethodConfigured": "Er is geen authenticatiemethode geconfigureerd. Neem contact op met de beheerder en controleer de OIDC-instellingen."
   },

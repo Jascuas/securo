@@ -800,6 +800,8 @@
     "loginDescription": "Entre para acessar sua conta",
     "invalidCredentials": "E-mail ou senha incorretos",
     "serverError": "Não foi possível conectar ao servidor. Verifique sua conexão ou se o backend está em execução e tente novamente.",
+    "waking": "Ativando o Securo…",
+    "renewAccess": "Renovar acesso",
     "authConfigUnavailable": "Não foi possível carregar as opções de autenticação. O login local continua disponível; o servidor aplicará a política configurada.",
     "noAuthMethodConfigured": "Nenhum método de autenticação está configurado. Entre em contato com o administrador e verifique as configurações do OIDC.",
     "noAccount": "Não tem uma conta?",

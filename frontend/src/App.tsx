@@ -5,6 +5,7 @@ import { Toaster } from '@/components/ui/sonner'
 import { TooltipProvider } from '@/components/ui/tooltip'
 import { AppDirection } from '@/components/app-direction'
 import { ThemeProvider } from '@/components/theme-provider'
+import { ServerStart } from '@/components/server-start'
 import { AuthProvider } from '@/contexts/auth-provider'
 import { WorkspaceProvider } from '@/contexts/workspace-provider'
 import { CollectionFilterProvider } from '@/contexts/collection-filter-provider'
@@ -100,6 +101,7 @@ function App() {
         <AppDirection>
         <TooltipProvider>
         <BrowserRouter>
+          <ServerStart>
           <AuthProvider>
             <WorkspaceProvider>
             <Suspense fallback={<LoadingFallback />}>
@@ -175,6 +177,7 @@ function App() {
             <Toaster />
             </WorkspaceProvider>
           </AuthProvider>
+          </ServerStart>
         </BrowserRouter>
         </TooltipProvider>
         </AppDirection>

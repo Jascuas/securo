@@ -806,6 +806,8 @@
     "loginDescription": "Prihlás sa do svojho účtu",
     "invalidCredentials": "Nesprávny e-mail alebo heslo",
     "serverError": "Nepodarilo sa pripojiť k serveru. Skontroluj pripojenie alebo či beží backend a skús to znova.",
+    "waking": "Prebúdzanie Securo…",
+    "renewAccess": "Obnoviť prístup",
     "authConfigUnavailable": "Možnosti overenia sa nepodarilo načítať. Lokálne prihlásenie zostáva dostupné; server uplatní svoju nastavenú politiku.",
     "noAuthMethodConfigured": "Nie je nastavený žiadny spôsob overenia. Kontaktuj správcu a skontroluj nastavenia OIDC.",
     "noAccount": "Nemáš účet?",
